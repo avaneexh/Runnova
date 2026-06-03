@@ -1,0 +1,9 @@
+MongoDB connected
+Server listening on port 5051
+[0mGET /api/health [32m200[0m 4.740 ms - 78[0m
+[0mPOST /api/auth/login [32m200[0m 102.347 ms - 917[0m
+[0mGET /api/dashboard [32m200[0m 69.872 ms - 23308[0m
+[0mPOST /api/activities [32m201[0m 24.073 ms - 1273[0m
+[0mPOST /api/goals [32m201[0m 8.713 ms - 271[0m
+[0mPOST /api/challenges/6a0ffcb08993b16b1bc35291/join [32m200[0m 15.039 ms - 1000[0m
+[0mGET /api/activities [32m200[0m 11.762 ms - 5629[0m

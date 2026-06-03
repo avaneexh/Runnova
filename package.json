@@ -1,0 +1,12 @@
+{
+  "name": "runnova-mern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Runnova is a MERN fitness and social tracking platform for running, cycling, workouts, goals, and community engagement.",
+  "scripts": {
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "seed": "npm run seed --prefix server"
+  }
+}
